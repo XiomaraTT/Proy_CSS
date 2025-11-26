@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Futuro - Kioto Cloud</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in {
+            animation: fadeInUp 1s ease-out forwards;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .service-card {
+            transition: all 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .service-icon {
+            background: rgba(59, 130, 246, 0.1);
+            border: 2px solid #3b82f6;
+        }
+
+        .content-wrapper {
+            position: relative;
+            z-index: 10;
+        }
+
+        .timeline-item {
+            position: relative;
+            padding-left: 2rem;
+        }
+
+        .timeline-item:before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: #3b82f6;
+        }
+
+        .timeline-item:after {
+            content: '';
+            position: absolute;
+            left: 5px;
+            top: 12px;
+            width: 2px;
+            height: calc(100% - 12px);
+            background: #3b82f6;
+        }
+
+        .timeline-item:last-child:after {
+            display: none;
+        }
+    </style>
+</head>
+
+<body class="font-sans bg-white text-gray-800 overflow-x-hidden">
+
+    <!-- Navegación -->
+    <nav class="sticky top-0 z-50 bg-blue-900/95 backdrop-blur-md shadow-lg py-4">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row justify-between items-center text-white">
+            <!-- Logo -->
+            <div class="flex items-center mb-4 md:mb-0">
+                <i class="fas fa-cloud text-2xl mr-2 text-blue-400"></i>
+                <span class="text-xl font-bold tracking-wide">Kioto Cloud</span>
+            </div>
+
+            <!-- Enlaces -->
+            <div class="flex flex-wrap justify-center gap-3 md:gap-6">
+                <a href="index.html"
+                    class="px-4 py-2 font-medium rounded-lg hover:bg-blue-100 hover:text-blue-900 transition duration-300">Inicio</a>
+                <a href="historia.html"
+                    class="px-4 py-2 font-medium rounded-lg hover:bg-blue-100 hover:text-blue-900 transition duration-300">Historia</a>
+                <a href="tipos.html"
+                    class="px-4 py-2 font-medium rounded-lg hover:bg-blue-100 hover:text-blue-900 transition duration-300">Tipos</a>
+                <a href="aplicaciones.html"
+                    class="px-4 py-2 font-medium rounded-lg hover:bg-blue-100 hover:text-blue-900 transition duration-300">Aplicaciones</a>
+                <a href="contacto.html"
+                    class="px-4 py-2 font-medium rounded-lg hover:bg-blue-100 hover:text-blue-900 transition duration-300">Contáctanos</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="py-16 bg-gradient-to-br from-blue-50 to-indigo-100 fade-in content-wrapper relative">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold text-blue-800 mb-6">El Futuro de la Computación en la Nube</h1>
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                Descubre las tendencias y tecnologías emergentes que están dando forma al futuro de la computación en la
+                nube y transformando industrias enteras.
+            </p>
+        </div>
+    </section>
+
+    <!-- Sección de Tendencias Principales -->
+    <section class="py-20 bg-white fade-in content-wrapper">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4 text-blue-800">Tendencias Emergentes en Cloud Computing</h2>
+                <div class="w-24 h-1 bg-blue-500 mb-8 mx-auto"></div>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    La computación en la nube continúa evolucionando, impulsada por nuevas tecnologías y necesidades
+                    empresariales cambiantes.
+                </p>
+            </div>
+
+            <!-- Tarjetas de Tendencias -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                <!-- Tarjeta 1 - Edge Computing -->
+                <div
+                    class="service-card bg-white rounded-2xl overflow-hidden shadow-lg border border-gray-200 flex flex-col">
+                    <div class="h-48 flex items-center justify-center bg-cover bg-center"
+                        style="background-image: url('img/EdgeComputing.jpg');">
+                    </div>
+                    <div class="p-6 flex-grow">
+                        <div
+                            class="w-16 h-16 service-icon rounded-full flex items-center justify-center mb-4 -mt-12 mx-auto relative z-10 bg-white">
+                            <i class="fas fa-microchip text-2xl text-blue-600"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3 text-blue-800 text-center">Edge Computing</h3>
+                        <p class="text-gray-600 mb-4 text-center">
+                            Procesamiento de datos más cerca de donde se generan, reduciendo latencia y ancho de banda.
+                        </p>
+                        <div class="bg-blue-50 p-4 rounded-lg mt-4">
+                            <h4 class="font-semibold text-blue-800 mb-2">Aplicaciones:</h4>
+                            <ul class="text-sm text-gray-600 list-disc pl-5 space-y-1">
+                                <li>IoT y dispositivos conectados</li>
+                                <li>Vehículos autónomos</li>
+                                <li>Realidad aumentada y virtual</li>
+                                <li>Procesamiento en tiempo real</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 2 - Serverless Computing -->
+                <div
+                    class="service-card bg-white rounded-2xl overflow-hidden shadow-lg border border-gray-200 flex flex-col">
+                    <div class="h-48 flex items-center justify-center bg-cover bg-center"
+                        style="background-image: url('img/ServerlessComputing.png');">
+                    </div>
+
+                    <div class="p-6 flex-grow">
+                        <div
+                            class="w-16 h-16 service-icon rounded-full flex items-center justify-center mb-4 -mt-12 mx-auto relative z-10 bg-white">
+                            <i class="fas fa-bolt text-2xl text-blue-600"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3 text-blue-800 text-center">Serverless Computing</h3>
+                        <p class="text-gray-600 mb-4 text-center">
+                            Ejecución de código sin gestionar servidores, pagando solo por el tiempo de computación
+                            utilizado.
+                        </p>
+                        <div class="bg-blue-50 p-4 rounded-lg mt-4">
+                            <h4 class="font-semibold text-blue-800 mb-2">Beneficios:</h4>
+                            <ul class="text-sm text-gray-600 list-disc pl-5 space-y-1">
+                                <li>Reducción de costos operativos</li>
+                                <li>Escalabilidad automática</li>
+                                <li>Mayor enfoque en el código</li>
+                                <li>Ejemplos: AWS Lambda, Azure Functions</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 3 - AI/ML en la Nube -->
+                <div
+                    class="service-card bg-white rounded-2xl overflow-hidden shadow-lg border border-gray-200 flex flex-col">
+                    <div class="h-48 flex items-center justify-center bg-cover bg-center"
+                        style="background-image: url('img/AIMLNube.webp');">
+                    </div>
+                    <div class="p-6 flex-grow">
+                        <div
+                            class="w-16 h-16 service-icon rounded-full flex items-center justify-center mb-4 -mt-12 mx-auto relative z-10 bg-white">
+                            <i class="fas fa-brain text-2xl text-blue-600"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3 text-blue-800 text-center">AI y ML en la Nube</h3>
+                        <p class="text-gray-600 mb-4 text-center">
+                            Servicios de inteligencia artificial y machine learning como servicios accesibles para todas
+                            las empresas.
+                        </p>
+                        <div class="bg-blue-50 p-4 rounded-lg mt-4">
+                            <h4 class="font-semibold text-blue-800 mb-2">Servicios:</h4>
+                            <ul class="text-sm text-gray-600 list-disc pl-5 space-y-1">
+                                <li>Procesamiento de lenguaje natural</li>
+                                <li>Visión por computadora</li>
+                                <li>Modelos predictivos</li>
+                                <li>Reconocimiento de voz</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 4 - Quantum Computing -->
+                <div
+                    class="service-card bg-white rounded-2xl overflow-hidden shadow-lg border border-gray-200 flex flex-col">
+                    <div class="h-48 flex items-center justify-center bg-cover bg-center"
+                        style="background-image: url('img/QuantumComputing.jpg');">
+                    </div>
+                    <div class="p-6 flex-grow">
+                        <div
+                            class="w-16 h-16 service-icon rounded-full flex items-center justify-center mb-4 -mt-12 mx-auto relative z-10 bg-white">
+                            <i class="fas fa-atom text-2xl text-blue-600"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3 text-blue-800 text-center">Quantum Computing</h3>
+                        <p class="text-gray-600 mb-4 text-center">
+                            Computación cuántica accesible a través de la nube, revolucionando problemas computacionales
+                            complejos.
+                        </p>
+                        <div class="bg-blue-50 p-4 rounded-lg mt-4">
+                            <h4 class="font-semibold text-blue-800 mb-2">Aplicaciones:</h4>
+                            <ul class="text-sm text-gray-600 list-disc pl-5 space-y-1">
+                                <li>Optimización de sistemas complejos</li>
+                                <li>Descubrimiento de fármacos</li>
+                                <li>Criptografía avanzada</li>
+                                <li>Modelado financiero</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 5 - Cloud Híbrida y Multicloud -->
+                <div
+                    class="service-card bg-white rounded-2xl overflow-hidden shadow-lg border border-gray-200 flex flex-col">
+                    <div class="h-48 flex items-center justify-center bg-cover bg-center"
+                        style="background-image: url('img/CloudHíbridayMulticloud.webp');">
+                    </div>
+                    <div class="p-6 flex-grow">
+                        <div
+                            class="w-16 h-16 service-icon rounded-full flex items-center justify-center mb-4 -mt-12 mx-auto relative z-10 bg-white">
+                            <i class="fas fa-cloud text-2xl text-blue-600"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3 text-blue-800 text-center">Cloud Híbrida y Multicloud</h3>
+                        <p class="text-gray-600 mb-4 text-center">
+                            Estrategias que combinan múltiples nubes públicas y privadas para optimizar rendimiento,
+                            costos y resiliencia.
+                        </p>
+                        <div class="bg-blue-50 p-4 rounded-lg mt-4">
+                            <h4 class="font-semibold text-blue-800 mb-2">Ventajas:</h4>
+                            <ul class="text-sm text-gray-600 list-disc pl-5 space-y-1">
+                                <li>Evitar dependencia de un solo proveedor</li>
+                                <li>Optimización de costos</li>
+                                <li>Mayor resiliencia y disponibilidad</li>
+                                <li>Flexibilidad para elegir mejores servicios</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 6 - Cloud Nativo -->
+                <div
+                    class="service-card bg-white rounded-2xl overflow-hidden shadow-lg border border-gray-200 flex flex-col">
+                    <div class="h-48 flex items-center justify-center bg-cover bg-center"
+                        style="background-image: url('img/CloudNativo.png');">
+                    </div>
+                    <div class="p-6 flex-grow">
+                        <div
+                            class="w-16 h-16 service-icon rounded-full flex items-center justify-center mb-4 -mt-12 mx-auto relative z-10 bg-white">
+                            <i class="fas fa-leaf text-2xl text-blue-600"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3 text-blue-800 text-center">Cloud Nativo</h3>
+                        <p class="text-gray-600 mb-4 text-center">
+                            Desarrollo de aplicaciones diseñadas específicamente para entornos cloud, aprovechando
+                            contenedores y microservicios.
+                        </p>
+                        <div class="bg-blue-50 p-4 rounded-lg mt-4">
+                            <h4 class="font-semibold text-blue-800 mb-2">Tecnologías:</h4>
+                            <ul class="text-sm text-gray-600 list-disc pl-5 space-y-1">
+                                <li>Contenedores (Docker, Kubernetes)</li>
+                                <li>Arquitecturas de microservicios</li>
+                                <li>DevOps y CI/CD</li>
+                                <li>Infraestructura como código</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Evolución y Predicciones -->
+    <section class="py-20 bg-gradient-to-br from-blue-50 to-indigo-100 fade-in content-wrapper">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4 text-blue-800">Evolución y Predicciones</h2>
+                <div class="w-24 h-1 bg-blue-500 mb-8 mx-auto"></div>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Cómo se espera que evolucione la computación en la nube en los próximos años y su impacto en la
+                    sociedad y los negocios.
+                </p>
+            </div>
+
+            <div class="max-w-4xl mx-auto">
+                <!-- Línea de tiempo -->
+                <div class="space-y-8">
+                    <!-- 2024 -->
+                    <div class="timeline-item">
+                        <div class="bg-white p-6 rounded-xl shadow-md">
+                            <h3 class="text-xl font-bold text-blue-800 mb-2">2024 - Consolidación y Optimización</h3>
+                            <p class="text-gray-600 mb-4">
+                                Las empresas se enfocan en optimizar sus inversiones en la nube, adoptando estrategias
+                                de FinOps y mejorando la gobernanza.
+                            </p>
+                            <div class="bg-blue-50 p-4 rounded-lg">
+                                <h4 class="font-semibold text-blue-800 mb-2">Tendencias clave:</h4>
+                                <ul class="text-sm text-gray-600 list-disc pl-5 space-y-1">
+                                    <li>Mayor adopción de arquitecturas híbridas y multicloud</li>
+                                    <li>Enfoque en sostenibilidad y eficiencia energética</li>
+                                    <li>Expansión de servicios de IA generativa</li>
+                                    <li>Maduración de prácticas de seguridad Zero Trust</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 2025-2026 -->
+                    <div class="timeline-item">
+                        <div class="bg-white p-6 rounded-xl shadow-md">
+                            <h3 class="text-xl font-bold text-blue-800 mb-2">2025-2026 - Inteligencia Integrada</h3>
+                            <p class="text-gray-600 mb-4">
+                                La IA se integra profundamente en todos los servicios cloud, automatizando operaciones y
+                                mejorando la toma de decisiones.
+                            </p>
+                            <div class="bg-blue-50 p-4 rounded-lg">
+                                <h4 class="font-semibold text-blue-800 mb-2">Tendencias clave:</h4>
+                                <ul class="text-sm text-gray-600 list-disc pl-5 space-y-1">
+                                    <li>AIOps para operaciones automatizadas</li>
+                                    <li>Edge computing masivo para IoT</li>
+                                    <li>Computación sin servidor como estándar</li>
+                                    <li>Blockchain como servicio para transacciones seguras</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 2027-2028 -->
+                    <div class="timeline-item">
+                        <div class="bg-white p-6 rounded-xl shadow-md">
+                            <h3 class="text-xl font-bold text-blue-800 mb-2">2027-2028 - Computación Ubicua</h3>
+                            <p class="text-gray-600 mb-4">
+                                La computación en la nube se vuelve omnipresente, integrada en todos los aspectos de la
+                                vida digital y física.
+                            </p>
+                            <div class="bg-blue-50 p-4 rounded-lg">
+                                <h4 class="font-semibold text-blue-800 mb-2">Tendencias clave:</h4>
+                                <ul class="text-sm text-gray-600 list-disc pl-5 space-y-1">
+                                    <li>Computación cuántica comercial accesible</li>
+                                    <li>Metaverso empresarial impulsado por cloud</li>
+                                    <li>Redes 6G con integración cloud nativa</li>
+                                    <li>Autonomía completa en operaciones cloud</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 2029+ -->
+                    <div class="timeline-item">
+                        <div class="bg-white p-6 rounded-xl shadow-md">
+                            <h3 class="text-xl font-bold text-blue-800 mb-2">2029+ - Más Allá de la Nube</h3>
+                            <p class="text-gray-600 mb-4">
+                                La distinción entre computación local y en la nube se desdibuja, dando paso a un
+                                ecosistema computacional completamente distribuido.
+                            </p>
+                            <div class="bg-blue-50 p-4 rounded-lg">
+                                <h4 class="font-semibold text-blue-800 mb-2">Tendencias clave:</h4>
+                                <ul class="text-sm text-gray-600 list-disc pl-5 space-y-1">
+                                    <li>Interfaces cerebro-computadora basadas en cloud</li>
+                                    <li>Computación a nivel molecular</li>
+                                    <li>Infraestructuras autocurativas y autónomas</li>
+                                    <li>Integración completa con biotecnología</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-blue-950 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-10 text-center md:text-left">
+                <!-- Descripción -->
+                <div>
+                    <h3 class="text-2xl font-bold mb-3 text-blue-400">Kioto Cloud</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Explorando el poder de la computación en la nube para un futuro más inteligente, conectado y
+                        eficiente.
+                    </p>
+                </div>
+
+                <!-- Enlaces -->
+                <div>
+                    <h3 class="text-lg font-bold mb-4 text-blue-400">Enlaces Rápidos</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="index.html" class="hover:text-white transition">Inicio</a></li>
+                        <li><a href="historia.html" class="hover:text-white transition">Historia</a></li>
+                        <li><a href="tipos.html" class="hover:text-white transition">Tipos</a></li>
+                        <li><a href="aplicaciones.html" class="hover:text-white transition">Aplicaciones</a></li>
+                        <li><a href="futuro.html" class="hover:text-white transition">Futuro</a></li>
+                        <li><a href="contacto.html" class="hover:text-white transition">Contáctanos</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contacto -->
+                <div>
+                    <h3 class="text-lg font-bold mb-4 text-blue-400">Contacto</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><i class="fas fa-envelope mr-2"></i> xiomara.vtt@gmail.com</li>
+                        <li><i class="fas fa-phone mr-2"></i> 917 558 113</li>
+                        <li><i class="fas fa-map-marker-alt mr-2"></i> Lima, Perú</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Derechos -->
+            <div class="border-t border-blue-800 pt-6 text-center">
+                <p class="text-gray-400 text-sm">
+                    &copy; 2025 Xiomara Victoria Torres Tupia. Todos los derechos reservados.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Polyfills para navegadores antiguos -->
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=default%2Cfetch%2CPromise"></script>
+</body>
+
+</html>

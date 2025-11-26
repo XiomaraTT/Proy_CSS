@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tipos - Kioto Cloud</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <!-- Estilos comunes para compatibilidad entre navegadores -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <style>
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in {
+            animation: fadeInUp 1s ease-out forwards;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Estilo de tarjetas unificado */
+        .service-card {
+            transition: all 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .service-icon {
+            background: rgba(59, 130, 246, 0.1);
+            border: 2px solid #3b82f6;
+        }
+
+        /* Elementos decorativos laterales */
+        .content-wrapper {
+            position: relative;
+            z-index: 10;
+        }
+
+        /* Estilos para videos */
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%;
+            /* 16:9 aspect ratio */
+            height: 0;
+            overflow: hidden;
+            border-radius: 0.5rem;
+        }
+
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        .video-card {
+            background: rgba(255, 255, 255, 0.05);
+            transition: all 0.3s ease;
+        }
+
+        .video-card:hover {
+            background: rgba(255, 255, 255, 0.1);
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+
+<body class="font-sans bg-white text-gray-800 overflow-x-hidden">
+
+    <!-- Navegación -->
+    <nav class="sticky top-0 z-50 bg-blue-900/95 backdrop-blur-md shadow-lg py-4 content-wrapper">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row justify-between items-center text-white">
+            <div class="flex items-center mb-4 md:mb-0">
+                <i class="fas fa-cloud text-2xl mr-2 text-blue-400"></i>
+                <span class="text-xl font-bold tracking-wide">Kioto Cloud</span>
+            </div>
+            <div class="flex flex-wrap justify-center gap-3 md:gap-6">
+                <a href="index.html"
+                    class="px-4 py-2 font-medium rounded-lg hover:bg-blue-100 hover:text-blue-900 transition">Inicio</a>
+                <a href="historia.html"
+                    class="px-4 py-2 font-medium rounded-lg hover:bg-blue-100 hover:text-blue-900 transition">Historia</a>
+                <a href="tipos.html"
+                    class="px-4 py-2 font-medium rounded-lg bg-blue-100 text-blue-900 transition">Tipos</a>
+                <a href="aplicaciones.html"
+                    class="px-4 py-2 font-medium rounded-lg hover:bg-blue-100 hover:text-blue-900 transition">Aplicaciones</a>
+                <a href="contacto.html"
+                    class="px-4 py-2 font-medium rounded-lg hover:bg-blue-100 hover:text-blue-900 transition duration-300">Contáctanos</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="py-16 bg-gradient-to-br from-blue-50 to-indigo-100 fade-in content-wrapper relative">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold text-blue-800 mb-6">Tipos de Computación en la Nube</h1>
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                Descubre los diferentes modelos de servicio e implementación que ofrece la tecnología cloud para
+                transformar tu negocio.
+            </p>
+        </div>
+    </section>
+
+    <!-- Sección de Servicios -->
+    <section class="py-20 bg-white fade-in content-wrapper">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4 text-blue-800">Por Tipo de Servicio</h2>
+                <div class="w-24 h-1 bg-blue-500 mb-8 mx-auto"></div>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    La computación en la nube se divide en tres modelos principales de servicio, cada uno ofreciendo
+                    diferentes niveles de control, flexibilidad y gestión.
+                </p>
+            </div>
+
+            <!-- Tarjetas de Servicios -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                <!-- Tarjeta 1 - IaaS -->
+                <div
+                    class="service-card bg-white rounded-2xl overflow-hidden shadow-lg border border-gray-200 flex flex-col">
+                    <div class="h-48 bg-blue-600 flex items-center justify-center">
+                        <img src="img/IaaS.webp" alt="Infraestructura como Servicio" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6 flex-grow">
+                        <div
+                            class="w-16 h-16 service-icon rounded-full flex items-center justify-center mb-4 -mt-12 mx-auto relative z-10 bg-white">
+                            <i class="fas fa-server text-2xl text-blue-600"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3 text-blue-800 text-center">IaaS</h3>
+                        <p class="text-gray-600 mb-4 text-center">
+                            <span class="font-semibold">Infraestructura como Servicio</span> proporciona
+                            recursos de computación fundamentales como servidores virtuales, almacenamiento y
+                            redes bajo demanda.
+                        </p>
+                        <div class="bg-blue-50 p-4 rounded-lg mt-4">
+                            <h4 class="font-semibold text-blue-800 mb-2">Características principales:</h4>
+                            <ul class="text-sm text-gray-600 list-disc pl-5 space-y-1">
+                                <li>Máximo control sobre la infraestructura</li>
+                                <li>Escalabilidad instantánea</li>
+                                <li>Modelo de pago por uso</li>
+                                <li>Ejemplos: AWS EC2, Google Compute Engine, Azure Virtual Machines</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 2 - PaaS -->
+                <div
+                    class="service-card bg-white rounded-2xl overflow-hidden shadow-lg border border-gray-200 flex flex-col">
+                    <div class="h-48 bg-blue-600 flex items-center justify-center">
+                        <img src="img/PaaS.webp" alt="Plataforma como Servicio" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6 flex-grow">
+                        <div
+                            class="w-16 h-16 service-icon rounded-full flex items-center justify-center mb-4 -mt-12 mx-auto relative z-10 bg-white">
+                            <i class="fas fa-layer-group text-2xl text-blue-600"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3 text-blue-800 text-center">PaaS</h3>
+                        <p class="text-gray-600 mb-4 text-center">
+                            <span class="font-semibold">Plataforma como Servicio</span> ofrece un entorno
+                            completo para desarrollar, ejecutar y gestionar aplicaciones sin la complejidad de
+                            mantener la infraestructura.
+                        </p>
+                        <div class="bg-blue-50 p-4 rounded-lg mt-4">
+                            <h4 class="font-semibold text-blue-800 mb-2">Características principales:</h4>
+                            <ul class="text-sm text-gray-600 list-disc pl-5 space-y-1">
+                                <li>Entorno de desarrollo preconfigurado</li>
+                                <li>Gestión automática de recursos</li>
+                                <li>Integración con herramientas de desarrollo</li>
+                                <li>Ejemplos: Google App Engine, Heroku, Microsoft Azure App Services</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 3 - SaaS -->
+                <div
+                    class="service-card bg-white rounded-2xl overflow-hidden shadow-lg border border-gray-200 flex flex-col">
+                    <div class="h-48 bg-blue-600 flex items-center justify-center">
+                        <img src="img/SaaS.jpeg" alt="Software como Servicio" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6 flex-grow">
+                        <div
+                            class="w-16 h-16 service-icon rounded-full flex items-center justify-center mb-4 -mt-12 mx-auto relative z-10 bg-white">
+                            <i class="fas fa-desktop text-2xl text-blue-600"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3 text-blue-800 text-center">SaaS</h3>
+                        <p class="text-gray-600 mb-4 text-center">
+                            <span class="font-semibold">Software como Servicio</span> proporciona aplicaciones
+                            completas a través de Internet, eliminando la necesidad de instalación y
+                            mantenimiento local.
+                        </p>
+                        <div class="bg-blue-50 p-4 rounded-lg mt-4">
+                            <h4 class="font-semibold text-blue-800 mb-2">Características principales:</h4>
+                            <ul class="text-sm text-gray-600 list-disc pl-5 space-y-1">
+                                <li>Acceso desde cualquier dispositivo con conexión a Internet</li>
+                                <li>Actualizaciones automáticas y mantenimiento incluido</li>
+                                <li>Suscripción o pago por uso</li>
+                                <li>Ejemplos: Google Workspace, Salesforce, Microsoft 365, Dropbox</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Implementación -->
+    <section class="py-20 bg-gradient-to-br from-blue-50 to-indigo-100 fade-in content-wrapper">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4 text-blue-800">Por Tipo de Implementación</h2>
+                <div class="w-24 h-1 bg-blue-500 mb-8 mx-auto"></div>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Los modelos de implementación en la nube definen dónde se alojan los recursos y cómo se accede a
+                    ellos, ofreciendo diferentes niveles de control, seguridad y flexibilidad.
+                </p>
+            </div>
+
+            <!-- Tarjetas de Implementación -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                <!-- Tarjeta 1 - Nube Pública -->
+                <div
+                    class="service-card bg-white rounded-2xl overflow-hidden shadow-lg border border-gray-200 flex flex-col">
+                    <div class="h-48 bg-blue-600 flex items-center justify-center">
+                        <img src="img/NubePublica.jpg" alt="Nube Pública" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6 flex-grow">
+                        <div
+                            class="w-16 h-16 service-icon rounded-full flex items-center justify-center mb-4 -mt-12 mx-auto relative z-10 bg-white">
+                            <i class="fas fa-globe text-2xl text-blue-600"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3 text-blue-800 text-center">Nube Pública</h3>
+                        <p class="text-gray-600 mb-4 text-center">
+                            Los servicios se ofrecen a través de Internet y son compartidos entre múltiples
+                            organizaciones, proporcionando máxima escalabilidad y eficiencia de costos.
+                        </p>
+                        <div class="bg-blue-50 p-4 rounded-lg mt-4">
+                            <h4 class="font-semibold text-blue-800 mb-2">Ventajas principales:</h4>
+                            <ul class="text-sm text-gray-600 list-disc pl-5 space-y-1">
+                                <li>Costos reducidos al compartir infraestructura</li>
+                                <li>Alta escalabilidad y flexibilidad</li>
+                                <li>Mantenimiento gestionado por el proveedor</li>
+                                <li>Ejemplos: AWS, Google Cloud Platform, Microsoft Azure</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 2 - Nube Privada -->
+                <div
+                    class="service-card bg-white rounded-2xl overflow-hidden shadow-lg border border-gray-200 flex flex-col">
+                    <div class="h-48 bg-blue-600 flex items-center justify-center">
+                        <img src="img/NubePrivada.jpg" alt="Nube Privada" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6 flex-grow">
+                        <div
+                            class="w-16 h-16 service-icon rounded-full flex items-center justify-center mb-4 -mt-12 mx-auto relative z-10 bg-white">
+                            <i class="fas fa-lock text-2xl text-blue-600"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3 text-blue-800 text-center">Nube Privada</h3>
+                        <p class="text-gray-600 mb-4 text-center">
+                            La infraestructura es utilizada exclusivamente por una sola organización, ofreciendo
+                            mayor control, seguridad y personalización.
+                        </p>
+                        <div class="bg-blue-50 p-4 rounded-lg mt-4">
+                            <h4 class="font-semibold text-blue-800 mb-2">Ventajas principales:</h4>
+                            <ul class="text-sm text-gray-600 list-disc pl-5 space-y-1">
+                                <li>Mayor seguridad y control sobre los datos</li>
+                                <li>Personalización completa de la infraestructura</li>
+                                <li>Cumplimiento normativo más sencillo</li>
+                                <li>Ideal para industrias con datos sensibles: finanzas, salud, gobierno</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 3 - Nube Híbrida -->
+                <div
+                    class="service-card bg-white rounded-2xl overflow-hidden shadow-lg border border-gray-200 flex flex-col">
+                    <div class="h-48 bg-blue-600 flex items-center justify-center">
+                        <img src="img/NubeHibrida.png" alt="Nube Híbrida" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6 flex-grow">
+                        <div
+                            class="w-16 h-16 service-icon rounded-full flex items-center justify-center mb-4 -mt-12 mx-auto relative z-10 bg-white">
+                            <i class="fas fa-sync-alt text-2xl text-blue-600"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3 text-blue-800 text-center">Nube Híbrida</h3>
+                        <p class="text-gray-600 mb-4 text-center">
+                            Combina nubes públicas y privadas, permitiendo a las organizaciones aprovechar los
+                            beneficios de ambos modelos según sus necesidades específicas.
+                        </p>
+                        <div class="bg-blue-50 p-4 rounded-lg mt-4">
+                            <h4 class="font-semibold text-blue-800 mb-2">Ventajas principales:</h4>
+                            <ul class="text-sm text-gray-600 list-disc pl-5 space-y-1">
+                                <li>Flexibilidad para mover cargas de trabajo entre nubes</li>
+                                <li>Optimización de costos al usar nube pública para cargas variables</li>
+                                <li>Mantener datos sensibles en nube privada</li>
+                                <li>Ejemplos: VMware Cloud on AWS, Azure Stack, Google Anthos</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nueva Sección de Videos Cloud -->
+    <section class="bg-gray-900 py-24 sm:py-32 content-wrapper fade-in">
+        <div class="mx-auto max-w-7xl px-6 lg:px-8">
+            <div class="mx-auto max-w-2xl lg:mx-0">
+                <h2 class="text-4xl font-semibold tracking-tight text-pretty text-white sm:text-5xl">Videos sobre Cloud
+                    Computing</h2>
+                <p class="mt-2 text-lg/8 text-gray-300">Aprende con nuestros videos especializados sobre tecnologías
+                    cloud y sus aplicaciones.</p>
+            </div>
+            <div
+                class="mx-auto mt-10 grid max-w-2xl grid-cols-1 gap-x-8 gap-y-16 border-t border-gray-700 pt-10 sm:mt-16 sm:pt-16 lg:mx-0 lg:max-w-none lg:grid-cols-3">
+                <!-- Video 1 -->
+                <article class="flex max-w-xl flex-col items-start justify-between video-card rounded-xl p-6">
+                    <div class="flex items-center gap-x-4 text-xs mb-4">
+                        <time datetime="2024-03-16" class="text-gray-400">Jun 05, 2025</time>
+                        <a href="#"
+                            class="relative z-10 rounded-full bg-blue-800/60 px-3 py-1.5 font-medium text-blue-300 hover:bg-blue-800">AWS</a>
+                    </div>
+                    <div class="video-container mb-4">
+                        <video controls playsinline preload="metadata">
+                            <source src="vid/AWS.mp4" type="video/mp4">
+                            Tu navegador no soporta la etiqueta de vídeo. <a href="vid/AWS.mp4">Descargar vídeo</a>
+                        </video>
+                    </div>
+                    <div class="group relative grow">
+                        <h3 class="mt-3 text-lg/6 font-semibold text-white group-hover:text-blue-300">
+                            <a href="#">
+                                <span class="absolute inset-0"></span>
+                                Introducción a Amazon Web Services
+                            </a>
+                        </h3>
+                        <p class="mt-3 line-clamp-3 text-sm/6 text-gray-400">Descubre los fundamentos de AWS y cómo
+                            comenzar con los servicios cloud más populares del mercado.</p>
+                    </div>
+                    <div class="relative mt-6 flex items-center gap-x-4 justify-self-end w-full">
+                        <div class="flex items-center gap-2 text-gray-400 text-sm">
+                            <i class="fas fa-clock"></i>
+                            <span>3:11 min</span>
+                        </div>
+                        <div class="flex items-center gap-2 text-gray-400 text-sm ml-auto">
+                            <i class="fas fa-eye"></i>
+                            <span>25K vistas</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Video 2 -->
+                <article class="flex max-w-xl flex-col items-start justify-between video-card rounded-xl p-6">
+                    <div class="flex items-center gap-x-4 text-xs mb-4">
+                        <time datetime="2024-03-10" class="text-gray-400">Jun 05, 2025</time>
+                        <a href="#"
+                            class="relative z-10 rounded-full bg-blue-800/60 px-3 py-1.5 font-medium text-blue-300 hover:bg-blue-800">Azure</a>
+                    </div>
+                    <div class="video-container mb-4">
+                        <video controls playsinline preload="metadata">
+                            <source src="vid/Azure.mp4" type="video/mp4">
+                            Tu navegador no soporta la etiqueta de vídeo. <a href="vid/Azure.mp4">Descargar vídeo</a>
+                        </video>
+                    </div>
+                    <div class="group relative grow">
+                        <h3 class="mt-3 text-lg/6 font-semibold text-white group-hover:text-blue-300">
+                            <a href="#">
+                                <span class="absolute inset-0"></span>
+                                Fundamentos de Microsoft Azure
+                            </a>
+                        </h3>
+                        <p class="mt-3 line-clamp-3 text-sm/6 text-gray-400">Aprende los conceptos básicos de Azure y
+                            cómo implementar soluciones en la nube de Microsoft.</p>
+                    </div>
+                    <div class="relative mt-6 flex items-center gap-x-4 justify-self-end w-full">
+                        <div class="flex items-center gap-2 text-gray-400 text-sm">
+                            <i class="fas fa-clock"></i>
+                            <span>2:28 min</span>
+                        </div>
+                        <div class="flex items-center gap-2 text-gray-400 text-sm ml-auto">
+                            <i class="fas fa-eye"></i>
+                            <span>18K vistas</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Video 3 -->
+                <article class="flex max-w-xl flex-col items-start justify-between video-card rounded-xl p-6">
+                    <div class="flex items-center gap-x-4 text-xs mb-4">
+                        <time datetime="2024-02-12" class="text-gray-400">Jun 05, 2025</time>
+                        <a href="#"
+                            class="relative z-10 rounded-full bg-blue-800/60 px-3 py-1.5 font-medium text-blue-300 hover:bg-blue-800">Google
+                            Cloud</a>
+                    </div>
+                    <div class="video-container mb-4">
+                        <video controls playsinline preload="metadata">
+                            <source src="vid/GoogleCloud.mp4" type="video/mp4">
+                            Tu navegador no soporta la etiqueta de vídeo. <a href="vid/GoogleCloud.mp4">Descargar
+                                vídeo</a>
+                        </video>
+                    </div>
+                    <div class="group relative grow">
+                        <h3 class="mt-3 text-lg/6 font-semibold text-white group-hover:text-blue-300">
+                            <a href="#">
+                                <span class="absolute inset-0"></span>
+                                Google Cloud Platform para Principiantes
+                            </a>
+                        </h3>
+                        <p class="mt-3 line-clamp-3 text-sm/6 text-gray-400">Explora las herramientas y servicios de GCP
+                            para desarrollar aplicaciones escalables y seguras.</p>
+                    </div>
+                    <div class="relative mt-6 flex items-center gap-x-4 justify-self-end w-full">
+                        <div class="flex items-center gap-2 text-gray-400 text-sm">
+                            <i class="fas fa-clock"></i>
+                            <span>5:06 min</span>
+                        </div>
+                        <div class="flex items-center gap-2 text-gray-400 text-sm ml-auto">
+                            <i class="fas fa-eye"></i>
+                            <span>32K vistas</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Botón para ver más videos -->
+            <div class="text-center mt-12">
+                <a href="https://www.youtube.com/results?search_query=Cloud+Computing" target="_blank"
+                    class="inline-flex items-center gap-x-2 rounded-md bg-blue-600 px-6 py-3 text-sm font-semibold text-white shadow-sm hover:bg-blue-500 transition">
+                    <i class="fas fa-play-circle"></i>
+                    Ver más videos
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-blue-950 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-10 text-center md:text-left">
+                <!-- Descripción -->
+                <div>
+                    <h3 class="text-2xl font-bold mb-3 text-blue-400">Kioto Cloud</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Explorando el poder de la computación en la nube para un futuro más inteligente, conectado y
+                        eficiente.
+                    </p>
+                </div>
+
+                <!-- Enlaces -->
+                <div>
+                    <h3 class="text-lg font-bold mb-4 text-blue-400">Enlaces Rápidos</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="index.html" class="hover:text-white transition">Inicio</a></li>
+                        <li><a href="historia.html" class="hover:text-white transition">Historia</a></li>
+                        <li><a href="tipos.html" class="hover:text-white transition">Tipos</a></li>
+                        <li><a href="aplicaciones.html" class="hover:text-white transition">Aplicaciones</a></li>
+                        <li><a href="contacto.html" class="hover:text-white transition">Contáctanos</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contacto -->
+                <div>
+                    <h3 class="text-lg font-bold mb-4 text-blue-400">Contacto</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><i class="fas fa-envelope mr-2"></i> xiomara.vtt@gmail.com</li>
+                        <li><i class="fas fa-phone mr-2"></i> 917 558 113</li>
+                        <li><i class="fas fa-map-marker-alt mr-2"></i> Lima, Perú</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Derechos -->
+            <div class="border-t border-blue-800 pt-6 text-center">
+                <p class="text-gray-400 text-sm">
+                    &copy; 2025 Xiomara Victoria Torres Tupia. Todos los derechos reservados.
+                </p>
+            </div>
+        </div>
+    </footer>
+    <!-- Polyfills para navegadores antiguos (fetch, Promise, etc.) -->
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=default%2Cfetch%2CPromise"></script>
+</body>
+
+</html>

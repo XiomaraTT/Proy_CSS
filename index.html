@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio - Kioto Cloud</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <!-- Estilos comunes para compatibilidad entre navegadores -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <style>
+        /* Animaciones suaves */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in {
+            animation: fadeInUp 1s ease-out forwards;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+
+<body class="font-sans bg-blue-950 text-gray-100">
+
+    <!-- Navegación -->
+    <nav class="sticky top-0 z-50 bg-blue-900/95 backdrop-blur-md shadow-lg py-4">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row justify-between items-center text-white">
+            <!-- Logo -->
+            <div class="flex items-center mb-4 md:mb-0">
+                <i class="fas fa-cloud text-2xl mr-2 text-blue-400"></i>
+                <span class="text-xl font-bold tracking-wide">Kioto Cloud</span>
+            </div>
+
+            <!-- Enlaces -->
+            <div class="flex flex-wrap justify-center gap-3 md:gap-6">
+                <a href="index.html"
+                    class="px-4 py-2 font-medium rounded-lg bg-blue-100 text-blue-900 transition duration-300">Inicio</a>
+                <a href="historia.html"
+                    class="px-4 py-2 font-medium rounded-lg hover:bg-blue-100 hover:text-blue-900 transition duration-300">Historia</a>
+                <a href="tipos.html"
+                    class="px-4 py-2 font-medium rounded-lg hover:bg-blue-100 hover:text-blue-900 transition duration-300">Tipos</a>
+                <a href="aplicaciones.html"
+                    class="px-4 py-2 font-medium rounded-lg hover:bg-blue-100 hover:text-blue-900 transition duration-300">Aplicaciones</a>
+                <a href="contacto.html"
+                    class="px-4 py-2 font-medium rounded-lg hover:bg-blue-100 hover:text-blue-900 transition duration-300">Contáctanos</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="h-[32rem] bg-fixed bg-cover bg-center flex items-center justify-center text-center px-4 fade-in"
+        style="background-image: linear-gradient(rgba(15, 23, 42, 0.7), rgba(15, 23, 42, 0.7)), url('https://images.unsplash.com/photo-1544197150-b99a580bb7a8?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');">
+        <div class="max-w-3xl text-white">
+            <h1 class="text-4xl md:text-5xl font-extrabold mb-4">Bienvenido al Mundo de las Tecnologías Cloud</h1>
+            <p class="text-lg md:text-xl opacity-90 leading-relaxed">
+                Explora el fascinante mundo de la computación en la nube y descubre cómo impulsa la era digital.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contenido -->
+    <section id="contenido" class="py-20 px-6 bg-gradient-to-b from-blue-50 to-white text-gray-800 fade-in">
+        <div class="max-w-6xl mx-auto text-center">
+            <h2 class="text-4xl font-bold mb-6 text-blue-900">¿Qué es la Tecnología Cloud?</h2>
+            <div class="w-24 h-1 bg-blue-500 mx-auto mb-8"></div>
+
+            <div
+                class="bg-white rounded-2xl shadow-xl p-8 border border-blue-200 max-w-4xl mx-auto space-y-5 text-lg leading-relaxed">
+                <p>
+                    La <strong class="text-blue-500">Tecnología Cloud</strong> o computación en la nube permite acceder
+                    a recursos
+                    informáticos bajo demanda a través de Internet, sin necesidad de infraestructura local.
+                </p>
+                <p>
+                    Esto significa que empresas y usuarios pueden <strong class="text-blue-500">almacenar, procesar y
+                        gestionar
+                        información de forma remota</strong>, garantizando flexibilidad, seguridad y accesibilidad
+                    global.
+                </p>
+                <p>
+                    Actualmente, el modelo Cloud es el <strong class="text-blue-500">pilar del progreso
+                        tecnológico</strong>,
+                    impulsando áreas como inteligencia artificial, análisis de datos masivos y colaboración digital.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Características -->
+    <section id="beneficios" class="py-20 bg-blue-950 text-white fade-in">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold mb-4 text-blue-200">Características Principales</h2>
+            <div class="w-24 h-1 bg-blue-400 mx-auto mb-8"></div>
+            <p class="text-lg opacity-90 max-w-3xl mx-auto mb-12"> Descubre por qué las empresas líderes eligen la
+                tecnología Cloud </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-6xl mx-auto">
+                <!-- Card -->
+                <div
+                    class="bg-blue-800/40 rounded-2xl p-6 border border-blue-700 hover:bg-blue-700/60 transform hover:scale-105 transition duration-300">
+                    <div class="w-12 h-12 bg-blue-700 rounded-lg flex items-center justify-center mb-4 mx-auto"> <i
+                            class="fas fa-globe text-xl"></i> </div>
+                    <h3 class="text-xl font-bold mb-3">Accesibilidad</h3>
+                    <p class="opacity-90">Accede a tus datos y aplicaciones desde cualquier lugar del mundo.</p>
+                </div>
+
+                <div
+                    class="bg-blue-800/40 rounded-2xl p-6 border border-blue-700 hover:bg-blue-700/60 transform hover:scale-105 transition duration-300">
+                    <div class="w-12 h-12 bg-blue-700 rounded-lg flex items-center justify-center mb-4 mx-auto"> <i
+                            class="fas fa-expand-arrows-alt text-xl"></i> </div>
+                    <h3 class="text-xl font-bold mb-3">Escalabilidad</h3>
+                    <p class="opacity-90">Aumenta o reduce recursos según la demanda sin esfuerzo.</p>
+                </div>
+
+                <div
+                    class="bg-blue-800/40 rounded-2xl p-6 border border-blue-700 hover:bg-blue-700/60 transform hover:scale-105 transition duration-300">
+                    <div class="w-12 h-12 bg-blue-700 rounded-lg flex items-center justify-center mb-4 mx-auto"> <i
+                            class="fas fa-coins text-xl"></i> </div>
+                    <h3 class="text-xl font-bold mb-3">Pago por Uso</h3>
+                    <p class="opacity-90">Solo pagas por los recursos que realmente utilizas.</p>
+                </div>
+
+                <div
+                    class="bg-blue-800/40 rounded-2xl p-6 border border-blue-700 hover:bg-blue-700/60 transform hover:scale-105 transition duration-300">
+                    <div class="w-12 h-12 bg-blue-700 rounded-lg flex items-center justify-center mb-4 mx-auto"> <i
+                            class="fas fa-shield-alt text-xl"></i> </div>
+                    <h3 class="text-xl font-bold mb-3">Seguridad</h3>
+                    <p class="opacity-90">Garantiza funcionamiento continuo y protección avanzada de datos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="h-96 bg-fixed bg-cover bg-center flex items-center justify-center text-center px-4 fade-in"
+        style="background-image: linear-gradient(rgba(10, 20, 40, 0.7), rgba(10, 20, 40, 0.7)), url('img/Cloud2.webp');">
+        <div class="text-center text-white px-4 max-w-4xl">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">El Futuro es Cloud</h2>
+            <p class="text-xl md:text-2xl mb-8 opacity-90">
+                Únete a la revolución digital y lleva tus ideas al siguiente nivel con las tecnologías en la nube.
+            </p>
+            <a href="futuro.html"
+                class="border-2 border-white px-8 py-3 rounded-lg font-semibold hover:bg-white hover:text-blue-900 transition duration-300 text-lg">
+                <i class="fas fa-book mr-2"></i> Aprender Más
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-blue-950 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-10 text-center md:text-left">
+                <!-- Descripción -->
+                <div>
+                    <h3 class="text-2xl font-bold mb-3 text-blue-400">Kioto Cloud</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Explorando el poder de la computación en la nube para un futuro más inteligente, conectado y
+                        eficiente.
+                    </p>
+                </div>
+
+                <!-- Enlaces -->
+                <div>
+                    <h3 class="text-lg font-bold mb-4 text-blue-400">Enlaces Rápidos</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="index.html" class="hover:text-white transition">Inicio</a></li>
+                        <li><a href="historia.html" class="hover:text-white transition">Historia</a></li>
+                        <li><a href="tipos.html" class="hover:text-white transition">Tipos</a></li>
+                        <li><a href="aplicaciones.html" class="hover:text-white transition">Aplicaciones</a></li>
+                        <li><a href="contacto.html" class="hover:text-white transition">Contáctanos</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contacto -->
+                <div>
+                    <h3 class="text-lg font-bold mb-4 text-blue-400">Contacto</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><i class="fas fa-envelope mr-2"></i> xiomara.vtt@gmail.com</li>
+                        <li><i class="fas fa-phone mr-2"></i> 917 558 113</li>
+                        <li><i class="fas fa-map-marker-alt mr-2"></i> Lima, Perú</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Derechos -->
+            <div class="border-t border-blue-800 pt-6 text-center">
+                <p class="text-gray-400 text-sm">
+                    &copy; 2025 Xiomara Victoria Torres Tupia. Todos los derechos reservados.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Polyfills para navegadores antiguos (fetch, Promise, etc.) -->
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=default%2Cfetch%2CPromise"></script>
+</body>
+
+</html>

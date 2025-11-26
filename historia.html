@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Historia - Kioto Cloud</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <!-- Estilos comunes para compatibilidad entre navegadores -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <style>
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in {
+            animation: fadeInUp 1s ease-out forwards;
+        }
+
+        .zoom-hover {
+            transition: transform 0.5s ease, box-shadow 0.5s ease;
+        }
+
+        .zoom-hover:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 30px rgb(63, 127, 170);
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Estilos para mejorar la línea de tiempo */
+        .timeline-item {
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        @media (min-width: 768px) {
+            .timeline-item {
+                padding: 2rem;
+            }
+        }
+    </style>
+</head>
+
+<body class="font-sans bg-blue-950 text-gray-100">
+
+    <!-- Navegación -->
+    <nav class="sticky top-0 z-50 bg-blue-900/95 backdrop-blur-md shadow-lg py-4">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row justify-between items-center text-white">
+            <div class="flex items-center mb-4 md:mb-0">
+                <i class="fas fa-cloud text-2xl mr-2 text-blue-400"></i>
+                <span class="text-xl font-bold tracking-wide">Kioto Cloud</span>
+            </div>
+
+            <div class="flex flex-wrap justify-center gap-3 md:gap-6">
+                <a href="index.html"
+                    class="px-4 py-2 font-medium rounded-lg hover:bg-blue-100 hover:text-blue-900 transition duration-300">Inicio</a>
+                <a href="historia.html"
+                    class="px-4 py-2 font-medium rounded-lg bg-blue-100 text-blue-900 transition duration-300">Historia</a>
+                <a href="tipos.html"
+                    class="px-4 py-2 font-medium rounded-lg hover:bg-blue-100 hover:text-blue-900 transition duration-300">Tipos</a>
+                <a href="aplicaciones.html"
+                    class="px-4 py-2 font-medium rounded-lg hover:bg-blue-100 hover:text-blue-900 transition duration-300">Aplicaciones</a>
+                <a href="contacto.html"
+                    class="px-4 py-2 font-medium rounded-lg hover:bg-blue-100 hover:text-blue-900 transition duration-300">Contáctanos</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Nuevo Hero Section -->
+    <div class="relative overflow-hidden bg-white fade-in">
+        <div class="pt-16 pb-80 sm:pt-24 sm:pb-40 lg:pt-40 lg:pb-48">
+            <div class="relative mx-auto max-w-7xl px-4 sm:static sm:px-6 lg:px-8">
+                <div class="sm:max-w-lg">
+                    <h1 class="text-4xl font-bold tracking-tight text-gray-900 sm:text-6xl">Historia de las Tecnologías
+                        Cloud</h1>
+                    <p class="mt-4 text-xl text-gray-500">Desde una simple idea en los años 60 hasta convertirse en el
+                        motor de la transformación digital global.</p>
+                    <a href="#timeline" class="mt-8 inline-block rounded-md border border-transparent bg-blue-900 px-8 py-3 text-center font-medium text-white 
+                    hover:bg-blue-800 transition duration-300 focus:outline-none focus:ring-2 focus:ring-blue-400">
+                        Explorar la Historia </a>
+                </div>
+                <div>
+                    <div class="mt-10">
+                        <!-- Grid de imágenes decorativas -->
+                        <div aria-hidden="true"
+                            class="pointer-events-none lg:absolute lg:inset-y-0 lg:mx-auto lg:w-full lg:max-w-7xl">
+                            <div
+                                class="absolute transform sm:top-0 sm:left-1/2 sm:translate-x-8 lg:top-1/2 lg:left-1/2 lg:translate-x-8 lg:-translate-y-1/2">
+                                <div class="flex items-center space-x-6 lg:space-x-8">
+                                    <div class="grid shrink-0 grid-cols-1 gap-y-6 lg:gap-y-8">
+                                        <div class="h-64 w-44 overflow-hidden rounded-lg sm:opacity-0 lg:opacity-100">
+                                            <img src="img/Cloud5.jpeg" alt="Servidores cloud"
+                                                class="size-full object-cover object-center" />
+                                        </div>
+                                        <div class="h-64 w-44 overflow-hidden rounded-lg">
+                                            <img src="img/Img1.webp" alt="Data center"
+                                                class="size-full object-cover object-center" />
+                                        </div>
+                                    </div>
+
+                                    <div class="grid shrink-0 grid-cols-1 gap-y-6 lg:gap-y-8">
+                                        <div class="h-64 w-44 overflow-hidden rounded-lg">
+                                            <img src="img/Img3.jpg" alt="Redes cloud"
+                                                class="size-full object-cover object-center" />
+                                        </div>
+                                        <div class="h-64 w-44 overflow-hidden rounded-lg">
+                                            <img src="img/Cloud6.webp" alt="Computación en la nube"
+                                                class="size-full object-cover object-center" />
+                                        </div>
+                                        <div class="h-64 w-44 overflow-hidden rounded-lg">
+                                            <img src="img/Cloud8.webp" alt="Tecnología cloud"
+                                                class="size-full object-cover object-center" />
+                                        </div>
+                                    </div>
+                                    <div class="grid shrink-0 grid-cols-1 gap-y-6 lg:gap-y-8">
+                                        <div class="h-64 w-44 overflow-hidden rounded-lg">
+                                            <img src="img/Img2.png" alt="Infraestructura cloud"
+                                                class="size-full object-cover object-center" />
+                                        </div>
+                                        <div class="h-64 w-44 overflow-hidden rounded-lg">
+                                            <img src="img/Cloud7.webp" alt="Servicios cloud"
+                                                class="size-full object-cover object-center" />
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Introducción -->
+    <section class="py-20 px-6 bg-gradient-to-b from-blue-50 to-white text-gray-800 fade-in">
+        <div class="max-w-5xl mx-auto text-center">
+            <h2 class="text-4xl font-bold mb-6 text-blue-900">Evolución de la Computación en la Nube</h2>
+            <div class="w-24 h-1 bg-blue-500 mx-auto mb-8"></div>
+
+            <p class="text-lg leading-relaxed mb-8">
+                La <strong class="text-blue-500">computación en la nube</strong> o <em>Cloud Computing</em> permite
+                acceder a recursos informáticos como servidores, almacenamiento, bases de datos, redes y software
+                a través de Internet, sin depender de infraestructura local.
+            </p>
+            <p class="text-lg leading-relaxed">
+                Su desarrollo ha sido el resultado de décadas de innovación tecnológica, impulsada por la expansión de
+                Internet, la virtualización y el auge del software como servicio. A continuación, te presentamos los
+                principales hitos que definieron su historia.
+            </p>
+        </div>
+    </section>
+
+    <!-- Línea de Tiempo con imágenes -->
+    <section id="timeline" class="py-20 bg-gray-950 text-white fade-in">
+        <div class="container mx-auto px-4 md:px-6">
+            <h2 class="text-4xl font-bold text-center mb-12 text-blue-200"> Línea de Tiempo del Cloud</h2>
+
+            <div class="max-w-5xl mx-auto space-y-16">
+                <!-- 1960s -->
+                <div
+                    class="flex flex-col md:flex-row items-center gap-8 zoom-hover timeline-item bg-blue-900/50 rounded-2xl p-6 md:p-8">
+                    <img src="img/IniciosCloud.webp" alt="Inicios de la computación"
+                        class="w-full md:w-1/2 rounded-2xl shadow-lg">
+                    <div class="w-full md:w-1/2">
+                        <h3 class="text-2xl font-semibold mb-3 text-blue-300">1960s – Los inicios conceptuales</h3>
+                        <p class="text-gray-300 leading-relaxed">
+                            John McCarthy y J.C.R. Licklider propusieron la idea de la computación como un servicio
+                            público,
+                            similar a la electricidad. Licklider también impulsó la red ARPANET, precursora de Internet,
+                            sentando las bases del acceso remoto y los sistemas compartidos.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 1990s -->
+                <div
+                    class="flex flex-col md:flex-row-reverse items-center gap-8 zoom-hover timeline-item bg-blue-900/50 rounded-2xl p-6 md:p-8">
+                    <img src="img/InternetCloud.jpg" alt="Internet 1990s" class="w-full md:w-1/2 rounded-2xl shadow-lg">
+                    <div class="w-full md:w-1/2">
+                        <h3 class="text-2xl font-semibold mb-3 text-blue-300">1990s – Internet y los primeros servicios
+                            online</h3>
+                        <p class="text-gray-300 leading-relaxed">
+                            Con la masificación de Internet, surgieron plataformas como <strong>Hotmail (1996)</strong>
+                            y
+                            <strong>Salesforce (1999)</strong>. Estos servicios demostraron el potencial del software
+                            accesible desde la web, naciendo así el concepto de <em>Software como Servicio (SaaS)</em>.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 2000s -->
+                <div
+                    class="flex flex-col md:flex-row items-center gap-8 zoom-hover timeline-item bg-blue-900/50 rounded-2xl p-6 md:p-8">
+                    <img src="img/ModernoCloud.webp" alt="AWS y la era del Cloud"
+                        class="w-full md:w-1/2 rounded-2xl shadow-lg">
+                    <div class="w-full md:w-1/2">
+                        <h3 class="text-2xl font-semibold mb-3 text-blue-300">2000s – El nacimiento del Cloud moderno
+                        </h3>
+                        <p class="text-gray-300 leading-relaxed">
+                            <strong>2006:</strong> Amazon lanza <strong>Amazon Web Services (AWS)</strong>, el primer
+                            servicio
+                            de infraestructura en la nube (IaaS).<br>
+                            <strong>2008:</strong> Google y Microsoft presentan sus plataformas Cloud. Desde entonces,
+                            el
+                            concepto de "nube" comenzó a ser una herramienta clave en los negocios tecnológicos.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 2010s -->
+                <div
+                    class="flex flex-col md:flex-row-reverse items-center gap-8 zoom-hover timeline-item bg-blue-900/50 rounded-2xl p-6 md:p-8">
+                    <img src="img/ExpansionCloud.jpeg" alt="Expansión Cloud"
+                        class="w-full md:w-1/2 rounded-2xl shadow-lg">
+                    <div class="w-full md:w-1/2">
+                        <h3 class="text-2xl font-semibold mb-3 text-blue-300">2010s – Expansión y adopción global</h3>
+                        <p class="text-gray-300 leading-relaxed">
+                            La nube se convierte en el núcleo de la economía digital. Empresas como Netflix, Spotify y
+                            Airbnb
+                            adoptan infraestructuras totalmente Cloud. Surgen conceptos como <strong>contenedores
+                                (Docker)</strong>,
+                            <strong>Cloud híbrido</strong> y <strong>multicloud</strong>.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 2020s -->
+                <div
+                    class="flex flex-col md:flex-row items-center gap-8 zoom-hover timeline-item bg-blue-900/50 rounded-2xl p-6 md:p-8">
+                    <img src="img/InteligenciaCloud.jpg" alt="Inteligencia Artificial y Cloud"
+                        class="w-full md:w-1/2 rounded-2xl shadow-lg">
+                    <div class="w-full md:w-1/2">
+                        <h3 class="text-2xl font-semibold mb-3 text-blue-300">2020s – El auge de la inteligencia en la
+                            nube</h3>
+                        <p class="text-gray-300 leading-relaxed">
+                            La integración del <strong>machine learning</strong>, <strong>IA</strong> y <strong>edge
+                                computing</strong>
+                            impulsa el desarrollo de una nube más inteligente. AWS, Azure y Google Cloud dominan el
+                            mercado
+                            ofreciendo servicios sin servidor (<em>serverless</em>) y análisis de datos en tiempo real.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Conclusión -->
+    <section class="py-20 px-6 bg-gradient-to-b from-white to-blue-50 text-gray-800 fade-in">
+        <div class="max-w-5xl mx-auto text-center">
+            <h2 class="text-3xl font-bold mb-6 text-blue-900">El Cloud: De visión a revolución</h2>
+            <p class="text-lg leading-relaxed mb-6">
+                La historia del Cloud es la historia del progreso tecnológico. Desde los laboratorios de los años 60
+                hasta los centros de datos globales del siglo XXI, la nube ha cambiado cómo vivimos, trabajamos y
+                aprendemos.
+            </p>
+            <p class="text-lg leading-relaxed">
+                En el futuro, veremos una <strong>nube más sostenible, accesible e inteligente</strong>, impulsada por
+                la colaboración entre humanos y máquinas, llevando la transformación digital a nuevos horizontes.
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-blue-950 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-10 text-center md:text-left">
+                <!-- Descripción -->
+                <div>
+                    <h3 class="text-2xl font-bold mb-3 text-blue-400">Kioto Cloud</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Explorando el poder de la computación en la nube para un futuro más inteligente, conectado y
+                        eficiente.
+                    </p>
+                </div>
+
+                <!-- Enlaces -->
+                <div>
+                    <h3 class="text-lg font-bold mb-4 text-blue-400">Enlaces Rápidos</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="index.html" class="hover:text-white transition">Inicio</a></li>
+                        <li><a href="historia.html" class="hover:text-white transition">Historia</a></li>
+                        <li><a href="tipos.html" class="hover:text-white transition">Tipos</a></li>
+                        <li><a href="aplicaciones.html" class="hover:text-white transition">Aplicaciones</a></li>
+                        <li><a href="contacto.html" class="hover:text-white transition">Contáctanos</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contacto -->
+                <div>
+                    <h3 class="text-lg font-bold mb-4 text-blue-400">Contacto</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><i class="fas fa-envelope mr-2"></i> xiomara.vtt@gmail.com</li>
+                        <li><i class="fas fa-phone mr-2"></i> 917 558 113</li>
+                        <li><i class="fas fa-map-marker-alt mr-2"></i> Lima, Perú</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Derechos -->
+            <div class="border-t border-blue-800 pt-6 text-center">
+                <p class="text-gray-400 text-sm">
+                    &copy; 2025 Xiomara Victoria Torres Tupia. Todos los derechos reservados.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Polyfills para navegadores antiguos (fetch, Promise, etc.) -->
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=default%2Cfetch%2CPromise"></script>
+</body>
+
+</html>

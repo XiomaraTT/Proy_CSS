@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contáctanos - Kioto Cloud</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Estilos comunes para compatibilidad entre navegadores -->
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Animaciones para las secciones */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in {
+            animation: fadeInUp 0.8s ease-out forwards;
+            opacity: 0;
+        }
+
+        .delay-100 {
+            animation-delay: 0.1s;
+        }
+
+        .delay-200 {
+            animation-delay: 0.2s;
+        }
+
+        .delay-300 {
+            animation-delay: 0.3s;
+        }
+
+        .delay-400 {
+            animation-delay: 0.4s;
+        }
+
+        .delay-500 {
+            animation-delay: 0.5s;
+        }
+    </style>
+</head>
+
+<body class="font-sans bg-white text-gray-800">
+
+    <!-- Navegación - Sin animación -->
+    <nav class="sticky top-0 z-50 bg-blue-900/95 backdrop-blur-md shadow-lg py-4">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row justify-between items-center text-white">
+            <div class="flex items-center mb-4 md:mb-0">
+                <i class="fas fa-cloud text-2xl mr-2 text-blue-400"></i>
+                <span class="text-xl font-bold tracking-wide">Kioto Cloud</span>
+            </div>
+            <div class="flex flex-wrap justify-center gap-3 md:gap-6">
+                <a href="index.html"
+                    class="px-4 py-2 font-medium rounded-lg hover:bg-blue-100 hover:text-blue-900 transition">Inicio</a>
+                <a href="historia.html"
+                    class="px-4 py-2 font-medium rounded-lg hover:bg-blue-100 hover:text-blue-900 transition">Historia</a>
+                <a href="tipos.html"
+                    class="px-4 py-2 font-medium rounded-lg hover:bg-blue-100 hover:text-blue-900 transition">Tipos</a>
+                <a href="aplicaciones.html"
+                    class="px-4 py-2 font-medium rounded-lg hover:bg-blue-100 hover:text-blue-900 transition">Aplicaciones</a>
+                <a href="contacto.html"
+                    class="px-4 py-2 font-medium rounded-lg bg-blue-100 text-blue-900 transition duration-300">Contáctanos</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero - Con animación -->
+    <section class="py-16 bg-gradient-to-br from-blue-50 to-indigo-100 fade-in">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold text-blue-800 mb-6">Contáctanos</h1>
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                Estamos aquí para ayudarte en cada paso del camino a las Tecnologías Cloud.
+            </p>
+        </div>
+    </section>
+
+    <!-- Sección de Contacto - Con animación -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-6xl mx-auto">
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+
+                    <!-- Información de contacto - Con animación -->
+                    <div class="lg:col-span-1 bg-blue-50 p-8 rounded-xl border border-blue-100 fade-in delay-100">
+                        <h2 class="text-3xl font-bold mb-6 text-blue-800">Información de Contacto</h2>
+                        <p class="text-gray-600 mb-8">Completa el formulario o utiliza cualquiera de nuestros canales
+                            para brindarte más información sobre las Tecnologías Cloud.</p>
+
+                        <div class="space-y-6 mb-10">
+                            <div class="flex items-start fade-in delay-200">
+                                <div class="bg-blue-100 p-3 rounded-lg mr-4">
+                                    <i class="fas fa-map-marker-alt text-blue-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-gray-800">Dirección</h4>
+                                    <p class="text-gray-600">Av. La Peruanidad. Lima, Perú. </p>
+                                </div>
+                            </div>
+                            <div class="flex items-start fade-in delay-300">
+                                <div class="bg-blue-100 p-3 rounded-lg mr-4">
+                                    <i class="fas fa-phone text-blue-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-gray-800">Teléfono</h4>
+                                    <p class="text-gray-600">+51 917 558 113</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start fade-in delay-400">
+                                <div class="bg-blue-100 p-3 rounded-lg mr-4">
+                                    <i class="fas fa-envelope text-blue-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-gray-800">Email</h4>
+                                    <p class="text-gray-600">xiomara.vtt@gmail.com</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start fade-in delay-500">
+                                <div class="bg-blue-100 p-3 rounded-lg mr-4">
+                                    <i class="fas fa-clock text-blue-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-gray-800">Horario de Atención</h4>
+                                    <p class="text-gray-600">Lun - Vie: 7:00 AM - 7:00 PM</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mt-8 fade-in">
+                            <h4 class="font-bold text-gray-800 mb-4">Síguenos en redes sociales</h4>
+                            <div class="flex space-x-3">
+                                <a href="#"
+                                    class="w-10 h-10 bg-blue-100 rounded-lg flex items-center justify-center hover:bg-blue-200 transition text-blue-600 hover:text-blue-800">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                                <a href="#"
+                                    class="w-10 h-10 bg-blue-100 rounded-lg flex items-center justify-center hover:bg-blue-200 transition text-blue-600 hover:text-blue-800">
+                                    <i class="fab fa-twitter"></i>
+                                </a>
+                                <a href="#"
+                                    class="w-10 h-10 bg-blue-100 rounded-lg flex items-center justify-center hover:bg-blue-200 transition text-blue-600 hover:text-blue-800">
+                                    <i class="fab fa-linkedin-in"></i>
+                                </a>
+                                <a href="#"
+                                    class="w-10 h-10 bg-blue-100 rounded-lg flex items-center justify-center hover:bg-blue-200 transition text-blue-600 hover:text-blue-800">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Formulario de contacto - Con animación -->
+                    <div
+                        class="lg:col-span-2 bg-gray-50 p-8 rounded-xl border border-gray-200 shadow-md transition-all duration-300 hover:shadow-lg fade-in delay-200">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-6">Envíanos un mensaje</h3>
+                        <form class="space-y-6">
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <div class="fade-in delay-300">
+                                    <label class="block text-gray-700 mb-2 font-medium" for="nombre">Nombre
+                                        completo</label>
+                                    <input type="text" id="nombre" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 
+                                        focus:border-transparent transition" placeholder="Tu nombre">
+                                </div>
+
+                                <div class="fade-in delay-400">
+                                    <label class="block text-gray-700 mb-2 font-medium" for="email">Email</label>
+                                    <input type="email" id="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none 
+                                    focus:ring-2 focus:ring-blue-500 focus:border-transparent transition"
+                                        placeholder="tu@email.com">
+                                </div>
+                            </div>
+
+                            <div class="fade-in delay-500">
+                                <label class="block text-gray-700 mb-2 font-medium"
+                                    for="institucion">Institución</label>
+                                <input type="text" id="institucion" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none 
+                                focus:ring-2 focus:ring-blue-500 focus:border-transparent transition"
+                                    placeholder="Nombre de tu institución">
+                            </div>
+
+                            <div class="fade-in">
+                                <label class="block text-gray-700 mb-2 font-medium" for="tipoU">Tipo de
+                                    institución</label>
+                                <select id="tipoU" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 
+                                    focus:border-transparent transition">
+                                    <option value="select">Selecciona un tipo</option>
+                                    <option value="universidad">Universidad</option>
+                                    <option value="instituto">Instituto</option>
+                                    <option value="cetpro">Cetpro</option>
+                                    <option value="otros">Otros</option>
+                                </select>
+                            </div>
+
+                            <div class="fade-in">
+                                <label class="block text-gray-700 mb-2 font-medium" for="mensaje">Mensaje</label>
+                                <textarea id="mensaje" rows="5" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 
+                                focus:ring-blue-500 focus:border-transparent transition"
+                                    placeholder="Describe tu consulta..."></textarea>
+                            </div>
+
+                            <button type="submit"
+                                class="w-full bg-blue-900 text-white py-4 rounded-lg font-semibold hover:bg-blue-950 transition shadow-md fade-in">
+                                Enviar Mensaje
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer - Sin animación -->
+    <footer class="bg-blue-950 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-10 text-center md:text-left">
+                <!-- Descripción -->
+                <div>
+                    <h3 class="text-2xl font-bold mb-3 text-blue-400">Kioto Cloud</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Explorando el poder de la computación en la nube para un futuro más inteligente, conectado y
+                        eficiente.
+                    </p>
+                </div>
+
+                <!-- Enlaces -->
+                <div>
+                    <h3 class="text-lg font-bold mb-4 text-blue-400">Enlaces Rápidos</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="index.html" class="hover:text-white transition">Inicio</a></li>
+                        <li><a href="historia.html" class="hover:text-white transition">Historia</a></li>
+                        <li><a href="tipos.html" class="hover:text-white transition">Tipos</a></li>
+                        <li><a href="aplicaciones.html" class="hover:text-white transition">Aplicaciones</a></li>
+                        <li><a href="contacto.html" class="hover:text-white transition">Contáctanos</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contacto -->
+                <div>
+                    <h3 class="text-lg font-bold mb-4 text-blue-400">Contacto</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><i class="fas fa-envelope mr-2"></i> xiomara.vtt@gmail.com</li>
+                        <li><i class="fas fa-phone mr-2"></i> 917 558 113</li>
+                        <li><i class="fas fa-map-marker-alt mr-2"></i> Lima, Perú</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Derechos -->
+            <div class="border-t border-blue-800 pt-6 text-center">
+                <p class="text-gray-400 text-sm">
+                    &copy; 2025 Xiomara Victoria Torres Tupia. Todos los derechos reservados.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Polyfills para navegadores antiguos (fetch, Promise, etc.) -->
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=default%2Cfetch%2CPromise"></script>
+</body>
+
+</html>
